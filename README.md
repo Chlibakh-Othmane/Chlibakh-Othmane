@@ -1,8 +1,12 @@
 # Bonjour, je suis Othmane Chlibakh 
 
 **Élève ingénieur en 5e année à l'EMSI RABAT, option IA / Data Science.**
-Je construis des systèmes de vision par ordinateur, des pipelines MLOps et des plateformes Big Data,
-du notebook jusqu'à l'application déployée.
+Je travaille sur toute la chaîne de la donnée, de la collecte jusqu'au modèle en production :
+
+- **Data Engineering** : pipelines de données, traitement distribué et en streaming (Spark, Kafka), data lakes, SQL, Docker
+- **Data Science** : analyse exploratoire, modélisation statistique, machine learning (scikit-learn, AutoML), explicabilité des modèles
+- **Intelligence artificielle** : vision par ordinateur et deep learning (PyTorch, YOLO), IA générative (LLM, RAG, agents)
+- **MLOps** : suivi d'expériences, versionnage des données, CI/CD, API et déploiement (MLflow, DVC, FastAPI, Kubernetes)
 
 -  En ce moment : **anonymisation de plaques d'immatriculation marocaines en vidéo** (YOLO11 + ByteTrack + Streamlit), mon projet de fin d'études
 -  J'approfondis : MLOps (MLflow, DVC, Docker, FastAPI), Spark et Kafka, l'IA générative
