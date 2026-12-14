@@ -1,0 +1,59 @@
+# Bonjour, je suis Othmane Chlibakh 👋
+
+**Élève ingénieur en 5e année à l'EMSI (Casablanca), option IA / Data Science.**
+Je construis des systèmes de vision par ordinateur, des pipelines MLOps et des plateformes Big Data,
+du notebook jusqu'à l'application déployée.
+
+- 🔭 En ce moment : **anonymisation de plaques d'immatriculation marocaines en vidéo** (YOLO11 + ByteTrack + Streamlit), mon projet de fin d'études
+- 🌱 J'approfondis : MLOps (MLflow, DVC, Docker, FastAPI), Spark et Kafka, l'IA générative
+- 🎯 Je cherche : un **stage de fin d'études** en Data Science / IA / MLOps
+
+---
+
+## 🛠️ Technologies
+
+**Langages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**IA et vision par ordinateur**
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![YOLO](https://img.shields.io/badge/Ultralytics_YOLO-111F68?style=flat&logo=yolo&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+
+**MLOps et applications**
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-13ADC7?style=flat&logo=dvc&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+
+**Big Data**
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat&logo=minio&logoColor=white)
+
+---
+
+## 🚀 Projets phares
+
+| Projet | Description | Stack |
+|---|---|---|
+| 🚗 **Anonymisation de plaques marocaines** *(bientôt public)* | Détecte, suit et floute les plaques dans une vidéo. **97,9 % de rappel** en validation, 11 à 16 images/s sur GPU. Application Streamlit avec diagnostic de la vidéo et indice de fiabilité. | YOLO11, ByteTrack, OpenCV, Streamlit |
+| 🚲 [**Pedali.ma — Big Data**](https://github.com/Chlibakh-Othmane/pedali-bigdata) | Plateforme de données pour vélos et trottinettes en libre-service : Kafka → Spark → data lake MinIO (Bronze / Silver / Gold). | Spark, Kafka, MinIO, Docker |
+| ⚙️ [**Parcours MLOps**](https://github.com/Chlibakh-Othmane?tab=repositories&q=mlops) | 9 TP de bout en bout : suivi d'expériences, versionnage des données, AutoML, workflows, explicabilité, conteneurisation, API. | MLflow, DVC, Docker, FastAPI, SHAP |
+| 📡 [**AI Tech Watcher**](https://github.com/Chlibakh-Othmane/AI-Tech-Watcher) | Agents de veille technologique qui collectent et analysent l'actualité tech (projet d'équipe). | LangGraph, BeautifulSoup |
+| 🦷 [**DentaLuxe**](https://github.com/Chlibakh-Othmane/dentaluxe) | Application de gestion d'un cabinet dentaire. | Java |
+| 🌐 [**Portfolio**](https://github.com/Chlibakh-Othmane/othmane-portfolio) | Mon site personnel. | Next.js, TypeScript |
+
+---
+
+## 📊 Activité
+
+![Statistiques GitHub](https://github-readme-stats.vercel.app/api/top-langs/?username=Chlibakh-Othmane&layout=compact&hide_border=true)
