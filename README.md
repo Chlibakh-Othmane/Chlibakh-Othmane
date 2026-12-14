@@ -10,7 +10,7 @@ Je travaille sur toute la chaîne de la donnée, de la collecte jusqu'au modèle
 
 -  En ce moment : **anonymisation de plaques d'immatriculation marocaines en vidéo** (YOLO11 + ByteTrack + Streamlit), mon projet de fin d'études
 -  J'approfondis : MLOps (MLflow, DVC, Docker, FastAPI), Spark et Kafka, l'IA générative
--  Je cherche : un **stage de fin d'études** en Data Science / IA / MLOps
+-  Je cherche : un **stage de fin d'études** en Data Engineering / Data Science / IA / MLOps
 -  Me contacter : [LinkedIn](https://www.linkedin.com/in/othmane-chlibakh) · [Portfolio](https://othmane-portfolio-three.vercel.app)
 
 ---
