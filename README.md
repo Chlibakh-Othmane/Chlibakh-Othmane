@@ -7,6 +7,7 @@ du notebook jusqu'à l'application déployée.
 -  En ce moment : **anonymisation de plaques d'immatriculation marocaines en vidéo** (YOLO11 + ByteTrack + Streamlit), mon projet de fin d'études
 -  J'approfondis : MLOps (MLflow, DVC, Docker, FastAPI), Spark et Kafka, l'IA générative
 -  Je cherche : un **stage de fin d'études** en Data Science / IA / MLOps
+-  Me contacter : [LinkedIn](https://www.linkedin.com/in/othmane-chlibakh) · [Portfolio](https://othmane-portfolio-three.vercel.app)
 
 ---
 
@@ -50,7 +51,7 @@ du notebook jusqu'à l'application déployée.
 | ⚙️ [**Parcours MLOps**](https://github.com/Chlibakh-Othmane?tab=repositories&q=mlops) | 9 TP de bout en bout : suivi d'expériences, versionnage des données, AutoML, workflows, explicabilité, conteneurisation, API. | MLflow, DVC, Docker, FastAPI, SHAP |
 | 📡 [**AI Tech Watcher**](https://github.com/Chlibakh-Othmane/AI-Tech-Watcher) | Agents de veille technologique qui collectent et analysent l'actualité tech (projet d'équipe). | LangGraph, BeautifulSoup |
 | 🦷 [**DentaLuxe**](https://github.com/Chlibakh-Othmane/dentaluxe) | Application de gestion d'un cabinet dentaire. | Java |
-| 🌐 [**Portfolio**](https://github.com/Chlibakh-Othmane/othmane-portfolio) | Mon site personnel. | Next.js, TypeScript |
+| 🌐 [**Portfolio**](https://othmane-portfolio-three.vercel.app) | Mon site personnel ([code source](https://github.com/Chlibakh-Othmane/othmane-portfolio)). | Next.js, TypeScript |
 
 ---
 
