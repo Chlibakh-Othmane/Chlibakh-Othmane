@@ -1,12 +1,12 @@
-# Bonjour, je suis Othmane Chlibakh 👋
+# Bonjour, je suis Othmane Chlibakh 
 
 **Élève ingénieur en 5e année à l'EMSI (Casablanca), option IA / Data Science.**
 Je construis des systèmes de vision par ordinateur, des pipelines MLOps et des plateformes Big Data,
 du notebook jusqu'à l'application déployée.
 
-- 🔭 En ce moment : **anonymisation de plaques d'immatriculation marocaines en vidéo** (YOLO11 + ByteTrack + Streamlit), mon projet de fin d'études
-- 🌱 J'approfondis : MLOps (MLflow, DVC, Docker, FastAPI), Spark et Kafka, l'IA générative
-- 🎯 Je cherche : un **stage de fin d'études** en Data Science / IA / MLOps
+-  En ce moment : **anonymisation de plaques d'immatriculation marocaines en vidéo** (YOLO11 + ByteTrack + Streamlit), mon projet de fin d'études
+-  J'approfondis : MLOps (MLflow, DVC, Docker, FastAPI), Spark et Kafka, l'IA générative
+-  Je cherche : un **stage de fin d'études** en Data Science / IA / MLOps
 
 ---
 
