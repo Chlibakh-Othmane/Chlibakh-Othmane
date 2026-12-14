@@ -1,6 +1,6 @@
 # Bonjour, je suis Othmane Chlibakh 
 
-**Élève ingénieur en 5e année à l'EMSI (Casablanca), option IA / Data Science.**
+**Élève ingénieur en 5e année à l'EMSI RABAT, option IA / Data Science.**
 Je construis des systèmes de vision par ordinateur, des pipelines MLOps et des plateformes Big Data,
 du notebook jusqu'à l'application déployée.
 
