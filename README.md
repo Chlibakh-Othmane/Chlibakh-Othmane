@@ -8,7 +8,7 @@ Je travaille sur toute la chaîne de la donnée, de la collecte jusqu'au modèle
 - **Intelligence artificielle** : vision par ordinateur et deep learning (PyTorch, YOLO), IA générative (LLM, RAG, agents)
 - **MLOps** : suivi d'expériences, versionnage des données, CI/CD, API et déploiement (MLflow, DVC, FastAPI, Kubernetes)
 
--  En ce moment : **anonymisation de plaques d'immatriculation marocaines en vidéo** (YOLO11 + ByteTrack + Streamlit), mon projet de fin d'études
+-  En ce moment : mon **stage de fin d'année sur la priorisation des vulnérabilités (CVE) selon leur score CVSS**. Chaque année, des milliers de failles de sécurité (CVE) sont publiées ; le score CVSS mesure leur gravité de 0 à 10. Le but est de classer automatiquement ces failles pour savoir lesquelles corriger en premier.
 -  J'approfondis : MLOps (MLflow, DVC, Docker, FastAPI), Spark et Kafka, l'IA générative
 -  Je cherche : un **stage de fin d'études** en Data Engineering / Data Science / IA / MLOps
 -  Me contacter : [LinkedIn](https://www.linkedin.com/in/othmane-chlibakh) · [Portfolio](https://othmane-portfolio-three.vercel.app)
