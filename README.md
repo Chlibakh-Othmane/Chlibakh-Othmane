@@ -11,7 +11,7 @@ du notebook jusqu'à l'application déployée.
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
 **Langages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -42,19 +42,19 @@ du notebook jusqu'à l'application déployée.
 
 ---
 
-## 🚀 Projets phares
+## Projets phares
 
 | Projet | Description | Stack |
 |---|---|---|
-| 🚗 **Anonymisation de plaques marocaines** *(bientôt public)* | Détecte, suit et floute les plaques dans une vidéo. **97,9 % de rappel** en validation, 11 à 16 images/s sur GPU. Application Streamlit avec diagnostic de la vidéo et indice de fiabilité. | YOLO11, ByteTrack, OpenCV, Streamlit |
-| 🚲 [**Pedali.ma — Big Data**](https://github.com/Chlibakh-Othmane/pedali-bigdata) | Plateforme de données pour vélos et trottinettes en libre-service : Kafka → Spark → data lake MinIO (Bronze / Silver / Gold). | Spark, Kafka, MinIO, Docker |
-| ⚙️ [**Parcours MLOps**](https://github.com/Chlibakh-Othmane?tab=repositories&q=mlops) | 9 TP de bout en bout : suivi d'expériences, versionnage des données, AutoML, workflows, explicabilité, conteneurisation, API. | MLflow, DVC, Docker, FastAPI, SHAP |
-| 📡 [**AI Tech Watcher**](https://github.com/Chlibakh-Othmane/AI-Tech-Watcher) | Agents de veille technologique qui collectent et analysent l'actualité tech (projet d'équipe). | LangGraph, BeautifulSoup |
-| 🦷 [**DentaLuxe**](https://github.com/Chlibakh-Othmane/dentaluxe) | Application de gestion d'un cabinet dentaire. | Java |
-| 🌐 [**Portfolio**](https://othmane-portfolio-three.vercel.app) | Mon site personnel ([code source](https://github.com/Chlibakh-Othmane/othmane-portfolio)). | Next.js, TypeScript |
+| **Anonymisation de plaques marocaines** *(bientôt public)* | Détecte, suit et floute les plaques dans une vidéo. **97,9 % de rappel** en validation, 11 à 16 images/s sur GPU. Application Streamlit avec diagnostic de la vidéo et indice de fiabilité. | YOLO11, ByteTrack, OpenCV, Streamlit |
+| [**Pedali.ma — Big Data**](https://github.com/Chlibakh-Othmane/pedali-bigdata) | Plateforme de données pour vélos et trottinettes en libre-service : Kafka → Spark → data lake MinIO (Bronze / Silver / Gold). | Spark, Kafka, MinIO, Docker |
+| [**Parcours MLOps**](https://github.com/Chlibakh-Othmane?tab=repositories&q=mlops) | 9 TP de bout en bout : suivi d'expériences, versionnage des données, AutoML, workflows, explicabilité, conteneurisation, API. | MLflow, DVC, Docker, FastAPI, SHAP |
+| [**AI Tech Watcher**](https://github.com/Chlibakh-Othmane/AI-Tech-Watcher) | Agents de veille technologique qui collectent et analysent l'actualité tech (projet d'équipe). | LangGraph, BeautifulSoup |
+| [**DentaLuxe**](https://github.com/Chlibakh-Othmane/dentaluxe) | Application de gestion d'un cabinet dentaire. | Java |
+| [**Portfolio**](https://othmane-portfolio-three.vercel.app) | Mon site personnel ([code source](https://github.com/Chlibakh-Othmane/othmane-portfolio)). | Next.js, TypeScript |
 
 ---
 
-## 📊 Activité
+## Activité
 
 ![Statistiques GitHub](https://github-readme-stats.vercel.app/api/top-langs/?username=Chlibakh-Othmane&layout=compact&hide_border=true)
